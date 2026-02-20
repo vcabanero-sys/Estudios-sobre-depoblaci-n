@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La despoblación como tema controversial</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #1F3A93;
+      --secondary-color: #E67E22;
+      --text-color: #2C3E50;
+      --bg-color: #F8F9FA;
+      --accent: #3498DB;
+      --font: 'Montserrat', sans-serif;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: var(--font); background: var(--bg-color); color: var(--text-color); }
+    header { background: var(--primary-color); color: white; text-align: center; padding: 2rem; }
+    header h1 { font-size: 2.8rem; }
+    header p { font-size: 1.2rem; }
+
+    section { padding: 2rem 1rem; max-width: 1000px; margin: auto; }
+    .summary-grid { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; margin-top: 1.5rem; }
+    .summary-card {
+      background: white; border-radius: 10px; padding: 1rem; text-align: center;
+      width: 280px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .summary-card:hover { transform: translateY(-5px); }
+    .summary-card img { width: 80px; margin-bottom: 0.7rem; }
+
+    .accordion-item { margin-bottom: 1rem; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 3px 6px rgba(0,0,0,0.1); }
+    .accordion-header {
+      background: var(--accent); color: white; padding: 1rem; cursor: pointer;
+      font-weight: bold;
+    }
+    .accordion-content { padding: 1rem; display: none; }
+
+    footer { background: var(--primary-color); color: white; text-align: center; padding: 1.5rem; margin-top: 2rem; font-size: 0.9rem; }
+    
+    @media (max-width: 768px) {
+      .summary-grid { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>La despoblación como tema controversial</h1>
+  <p>Percepciones del alumnado de ESO en contextos urbanos y rurales</p>
+</header>
+
+<section>
+  <h2>Resumen gráfico</h2>
+  <div class="summary-grid">
+    <div class="summary-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/252/252025.png" alt="Problema">
+      <h3>Problema</h3>
+      <p>La despoblación como cuestión socialmente viva y controvertida en la enseñanza de Historia.</p>
+    </div>
+    <div class="summary-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1621/1621968.png" alt="Evidencias">
+      <h3>Evidencias</h3>
+      <p>Diferencias de percepción entre alumnado de Segovia y Madrid, así como variaciones urbano/rural.</p>
+    </div>
+    <div class="summary-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1006/1006552.png" alt="Conclusiones">
+      <h3>Conclusiones</h3>
+      <p>La enseñanza de temas controversiales en Historia requiere enfoques didácticos sensibles al contexto.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Narrativa visual</h2>
+
+  <div class="accordion-item">
+    <div class="accordion-header">📍 Problema central</div>
+    <div class="accordion-content">
+      <p>La despoblación se aborda como un tema controversial en la educación secundaria, con relevancia social y educativa que no siempre se traduce en una enseñanza efectiva sobre sus múltiples dimensiones.</p>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <div class="accordion-header">📊 Evidencias del estudio</div>
+    <div class="accordion-content">
+      <p>Utilizando un enfoque de métodos mixtos, el estudio identifica diferencias significativas en la percepción del alumnado entre contextos rurales y urbanos, así como entre estudiantes de Segovia y Madrid, señalando cómo el entorno influye en la comprensión de la despoblación como problema social.</p>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <div class="accordion-header">🔍 Implicaciones didácticas</div>
+    <div class="accordion-content">
+      <p>La investigación sugiere que los contenidos controvertidos, como la despoblación, deben ser integrados en el currículo con estrategias didácticas que promuevan el pensamiento crítico y la comprensión profunda de procesos históricos y sociales complejos.</p>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  <p>📌 Cita en APA: Cabañero Martín, V. M. (2024). <em>La despoblación como tema controversial. Percepciones en alumnado de Segundo Curso de ESO en contextos socioeducativos diferentes: Rural/urbano y Segovia/Madrid</em>. <em>Clío. History and History Teaching,</em> 50. https://doi.org/10.26754/ojs_clio/clio.20245010844</p>
+</footer>
+
+<script>
+  document.querySelectorAll('.accordion-header').forEach(header => {
+    header.addEventListener('click', () => {
+      const content = header.nextElementSibling;
+      document.querySelectorAll('.accordion-content').forEach(c => {
+        if (c !== content) c.style.display = 'none';
+      });
+      content.style.display = content.style.display === 'block' ? 'none' : 'block';
+    });
+  });
+</script>
+
+</body>
+</html>
